@@ -19,7 +19,7 @@ The scripts and code for creating the data are have been run to create the build
 You will need to have a few things in place before you start. 
 
 - **Setup an OSM import account** - you may already have an OSM account. However, it's recommended you create an account specific for importing as a way of reverting any changes in case something goes wrong. Usually, it's your existing OSM  username followed by `_imports` (e.g. geografa_imports).
-- **Download and install the latest JOSM** - JOSM is a Java based application made specifically for editing and importing OSM data. For more info, read the docs on using JOSM.
+- **Download and install the latest JOSM** - JOSM is a Java based application made specifically for editing and importing OSM data. For more info, read the [docs on using JOSM](https://github.com/mapbox/mapping/wiki/Mapping%20with%20JOSM).
 
 ### Downloading an OSM file
 To select a file, go to [the list of currently available OSM files](https://github.com/pdxosgeo/pdxbldgimport/tree/master/data_to_import) and download the file using your Terminal application and the cURL command. You can't simply download and load the data and load it into JOSM since you may get an error. Instead, download the raw contents of a file hosted on GitHub using cURL. 
