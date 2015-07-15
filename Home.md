@@ -43,11 +43,17 @@ If you've completed a task, add the changeset number. More about this later.
 
 - **Validate the .osm file**. Validation checks for errors and you can highlight individual errors and correct them as needed. Common errors may be overlapping buildings or buildings with addresses but no street names.
 
+![validation](https://cloud.githubusercontent.com/assets/134753/8692254/7c57f7ce-2a81-11e5-98eb-6b703cf63f56.png)
+
 - **Download .osm data**. Download the existing OpenStreetMap data into the area of interest (in this case, your quarter section). By default, it should load into a separate layer. Fix any errors/warnings.
+
+![download osm](https://cloud.githubusercontent.com/assets/134753/8692274/abfcdc10-2a81-11e5-9782-4ff78e9a175a.png)
 
 - **Fix multipolygon errors**. Make sure any multipolygons are genuinely multipolygons with holes, and not single, multi-part buildings.
 
 - **Merge your buildings .osm file**. Merging can be done one of two ways. You can merge just selections with the existing OSM data, or merge all the buildings into the OSM data layer. The former is easier when no buildings exist in the area. When buildings already exist, such as in the inner part of downtown Portland, it's more common to encounter overlap errors and will take longer to validate.
+
+![merge](https://cloud.githubusercontent.com/assets/134753/8692512/a16479b4-2a83-11e5-827f-1029fea4009b.png)
 
 - **Fix streets**. Run Fix Street Addresses to flag any buildings where the addr:street tag does not match the name of the existing street in OSM. [This needs a link]
 
