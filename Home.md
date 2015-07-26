@@ -45,6 +45,8 @@ If you've completed a task, add the changeset number. More about this later.
 
 ![validation](https://cloud.githubusercontent.com/assets/134753/8692254/7c57f7ce-2a81-11e5-98eb-6b703cf63f56.png)
 
+*Note: If you don't see the validation panel select Windows > Validation Results*
+
 - **Download .osm data**. Download the existing OpenStreetMap data into the area of interest (in this case, your quarter section). By default, it should load into a separate layer. Fix any errors/warnings.
 
 ![download osm](https://cloud.githubusercontent.com/assets/134753/8692274/abfcdc10-2a81-11e5-9782-4ff78e9a175a.png)
