@@ -18,7 +18,7 @@ The scripts and code for creating the data are have been run to create the build
 ### Before You Start
 You will need to have a few things in place before you start. 
 
-- **Setup an OSM import account** - you may already have an OSM account. However, it's recommended you create an account specific for importing as a way of reverting any changes in case something goes wrong. Usually, it's your existing OSM  username followed by `_imports` (e.g. geografa_imports).
+- **Setup an OSM import account** - you may already have an OSM account. However, it's recommended you [create an account](https://www.openstreetmap.org/user/new) specific for importing as a way of reverting any changes in case something goes wrong. Usually, it's your existing OSM  username followed by `_imports` (e.g. geografa_imports).
 - **Download and install the latest JOSM** - [JOSM](https://josm.openstreetmap.de) is a Java based application made specifically for editing and importing OSM data. For more info, read the [docs on using JOSM](https://github.com/mapbox/mapping/wiki/Mapping%20with%20JOSM).
 
 ### Downloading an OSM file
