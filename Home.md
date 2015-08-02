@@ -18,8 +18,11 @@ The scripts and code for creating the data are have been run to create the build
 ### Before You Start
 You will need to have a few things in place before you start. 
 
-- **Setup an OSM import account** - you may already have an OSM account. However, it's recommended you [create an account](https://www.openstreetmap.org/user/new) specific for importing as a way of reverting any changes in case something goes wrong. Usually, it's your existing OSM  username followed by `_imports` (e.g. geografa_imports).
+- **Setup an OSM import account** - You may already have an OSM account, however, it's recommended you [create an account](https://www.openstreetmap.org/user/new) specific for importing as a way of reverting any changes in case something goes wrong. Usually, it's your existing OSM  username followed by `_imports` (e.g. geografa_imports).
 - **Download and install the latest JOSM** - [JOSM](https://josm.openstreetmap.de) is a Java based application made specifically for editing and importing OSM data. For more info, read the [docs on using JOSM](https://github.com/mapbox/mapping/wiki/Mapping%20with%20JOSM).
+- **Link your OSM account in JOSM** - In order to upload data to the OSM servers, you'll need to link your account in JOSM.  You can do that by Going to `JOSM > Preferences > Connection Settings`.  Select "Use OAuth" and press "New Access Token."
+
+![authentication2](https://cloud.githubusercontent.com/assets/25/9027545/54fac5f8-390e-11e5-9cde-b42275bf9593.png)
 
 ### Downloading an OSM file
 To select a file, go to [the list of currently available OSM files](https://github.com/pdxosgeo/pdxbldgimport/tree/master/data_to_import) and download the file using your Terminal application and the cURL command. You can't simply download and load the data and load it into JOSM since you may get an error. Instead, download the raw contents of a file hosted on GitHub using cURL. 
@@ -63,7 +66,7 @@ If you've completed a task, add the changeset number. More about this later.
 
 - **Re-run validate**. Make sure there are no conflicts with existing data.
 
-- **Upload from the merged layer**. When you are certain all errors are fixed, upload the merged data layer to OpenStreetMap.
+- **Upload from the merged layer**. When you are certain all errors are fixed, upload the merged data layer to OpenStreetMap.   
 
 - **Add comments to your changeset**. When you commit the changeset, please add a changeset comment something like:
 > "Consolidated quarter section import (1n2w27a), part of Portland OR Building Import project"
