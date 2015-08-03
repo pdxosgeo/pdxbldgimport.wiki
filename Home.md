@@ -60,7 +60,7 @@ If you've completed a task, add the changeset number. More about this later.
 
 ![merge](https://cloud.githubusercontent.com/assets/134753/8692512/a16479b4-2a83-11e5-827f-1029fea4009b.png)
 
-- **Fix streets**. Ensure you have the [FixAddresses](http://wiki.openstreetmap.org/wiki/JOSM/Plugins/FixAddresses) JOSM plugin installed and then run `Tools > Fix Street Addresses` to flag any buildings where the addr:street tag does not match the name of the existing street in OSM. 
+- **Fix street addresses**. Ensure you have the [FixAddresses](http://wiki.openstreetmap.org/wiki/JOSM/Plugins/FixAddresses) JOSM plugin installed and then run `Tools > Fix Street Addresses` to flag any buildings where the addr:street tag does not match the name of the existing street in OSM. 
 
 - **Merge multiaddress file**. If you have an accompanying multiaddress .osm file, you will want to import that last and validate that addresses are within the building polygon.
 
@@ -74,6 +74,8 @@ If you've completed a task, add the changeset number. More about this later.
   And in the `source` field add:
 
   > Portland Metro (http://wiki.openstreetmap.org/wiki/Portland,_OR_Bldg_import#Source_data)
+
+- **Rerun `Tools > Fix Street Addresses`** - Many times you'll need to make an additional pass at fixing street addresses after uploading your quarter section.
 
 ### When you are finished
 
