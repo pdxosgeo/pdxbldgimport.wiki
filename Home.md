@@ -71,6 +71,10 @@ If you've completed a task, add the changeset number. More about this later.
 - **Add comments to your changeset**. When you commit the changeset, please add a changeset comment something like:
 > "Consolidated quarter section import (1n2w27a), part of Portland OR Building Import project"
 
+  And in the `source` field add:
+
+  > Portland Metro (http://wiki.openstreetmap.org/wiki/Portland,_OR_Bldg_import#Source_data)
+
 ### When you are finished
 
 When the changeset is complete, please edit the [the Import Tasks list](https://github.com/pdxosgeo/pdxbldgimport/blob/master/data_to_import/Import_Tasks.md) to reflect the completed status and include a link to the changeset.
